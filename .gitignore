@@ -1,0 +1,11 @@
+# testes: artefatos temporários
+tests/.tmp/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# sistema
+.DS_Store
+Thumbs.db
